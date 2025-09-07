@@ -6,6 +6,7 @@ const nextConfig: NextConfig = {
     remotePatterns: [],
     unoptimized: true, // This will serve images directly without optimization
   },
+  output: "standalone", // Enable standalone output for better Docker support
 };
 
 export default nextConfig;

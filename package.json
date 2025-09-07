@@ -9,7 +9,11 @@
     "lint": "eslint",
     "seed": "ts-node --compiler-options {\"module\":\"CommonJS\"} prisma/seed.ts",
     "db:seed": "prisma db seed",
-    "reset-products": "ts-node --compiler-options {\"module\":\"CommonJS\"} prisma/reset-products.ts"
+    "reset-products": "ts-node --compiler-options {\"module\":\"CommonJS\"} prisma/reset-products.ts",
+    "docker:build": "docker build -t tote-mart .",
+    "docker:up": "docker-compose up -d",
+    "docker:down": "docker-compose down",
+    "docker:logs": "docker-compose logs -f app"
   },
   "prisma": {
     "seed": "ts-node --compiler-options {\"module\":\"CommonJS\"} prisma/seed.ts"
